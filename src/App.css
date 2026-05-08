@@ -1,0 +1,11 @@
+/* App-level animation utilities used alongside Tailwind */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes auroraGlow {
+  0%, 100% { box-shadow: 0 0 15px rgba(52, 211, 153, 0.3); }
+  50% { box-shadow: 0 0 30px rgba(52, 211, 153, 0.6); }
+}
+.animate-fadeIn { animation: fadeIn 0.35s ease-out; }
+.animate-auroraGlow { animation: auroraGlow 2s ease-in-out infinite; }
